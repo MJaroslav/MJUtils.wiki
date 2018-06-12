@@ -26,23 +26,23 @@ Wiki is in development and therefore many articles are missing.
 ## Добро пожаловать на MJUtils wiki!
 Вики разрабатывается и статьи могут отсутствовать.
 ## Оглавнение
-* [[Добавление в проект|installation]]
+* [[Добавление в проект|installation#ru]]
 ### Константы:
-* [[ConstantsFishing|constants_fishing]] — константы для [[UtilsFishing|utils_fishing]].
-* [[ConstantsTime|constants_time]] — константы единиц времени в тиках.
+* [[ConstantsFishing|constants_fishing#ru]] — константы для [[UtilsFishing|utils_fishing#ru]].
+* [[ConstantsTime|constants_time#ru]] — константы единиц времени в тиках.
 ### Утилиты:
-* [[UtilsFishing|utils_fishing]] — утилиты для работы с рыбалкой.
-* [[UtilsFuel|utils_fuel]] — утилиты для работы с топливом.
-* [[UtilsGame|utils_game]] — утилиты для работы с игрой (конвертация времени, атака сущностей, ротация блоков).
-* [[UtilsAnvil|utils_anvil]] — утилиты для работы с системой крафтов наковальни.
-* [[UtilsReaction|utils_reaction]] — утилиты для работы с событиями и мобами.
-* [[UtilsThaum|utils_thaum]] — утилиты для работы с Thaumcraft.
+* [[UtilsFishing|utils_fishing#ru]] — утилиты для работы с рыбалкой.
+* [[UtilsFuel|utils_fuel#ru]] — утилиты для работы с топливом.
+* [[UtilsGame|utils_game#ru]] — утилиты для работы с игрой (конвертация времени, атака сущностей, ротация блоков).
+* [[UtilsAnvil|utils_anvil#ru]] — утилиты для работы с системой крафтов наковальни.
+* [[UtilsReaction|utils_reaction#ru]] — утилиты для работы с событиями и мобами.
+* [[UtilsThaum|utils_thaum#ru]] — утилиты для работы с Thaumcraft.
 ### Модульная система:
-* [[IInit|modules_iinit]] — база модулей.
-* [[IModule|modules_imodule]] — базовый модуль.
-* [[ProxyBase|modules_proxybase]] — шаблон прокси.
-* [[ModuleHandler|modules_modulehandler]] — управление модульной системой.
-* [[ConfigurationBase|modules_configurationbase]] — обёртка для простой конфигурации.
-* [[ConfigurationHandler|modules_configurationhandler]] — управление продвинутой системой конфигурации.
-* [[ConfigCategory|modules_configcategory]] — часть продвинутой системы конфигурации, отвечает за категории.
-* [[ConfigField|modules_configfield]] — часть продвинутой системы конфигурации, отвечает за поля.
+* [[IInit|modules_iinit#ru]] — база модулей.
+* [[IModule|modules_imodule#ru]] — базовый модуль.
+* [[ProxyBase|modules_proxybase#ru]] — шаблон прокси.
+* [[ModuleHandler|modules_modulehandler#ru]] — управление модульной системой.
+* [[ConfigurationBase|modules_configurationbase#ru]] — обёртка для простой конфигурации.
+* [[ConfigurationHandler|modules_configurationhandler#ru]] — управление продвинутой системой конфигурации.
+* [[ConfigCategory|modules_configcategory#ru]] — часть продвинутой системы конфигурации, отвечает за категории.
+* [[ConfigField|modules_configfield#ru]] — часть продвинутой системы конфигурации, отвечает за поля.
